@@ -1,0 +1,44 @@
+.con{
+    width: 300px;
+    
+    border: 1px solid black;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 10px 10px gray;
+}
+img{
+    width: 100%;
+    overflow: hidden;
+    
+}
+.btn{
+    border: 0px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 4px 4px gray ;
+}
+.child{
+    padding: 10px;
+}
+p{
+    text-align: justify;
+}
+h1{
+    margin: 0;
+}
+.box{
+    padding-top: 100px;
+    display: flex;
+   
+                 /* space between cards */
+    flex-wrap: wrap;   /* responsive */
+    justify-content: center;
+    gap: 60px;
+}
+.btn:hover{
+    background-color: rgb(228, 214, 204);
+    cursor: pointer;
+}
+
